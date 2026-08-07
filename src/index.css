@@ -1,0 +1,34 @@
+:root {
+  --paper: #f7f3ea;
+  --paper-dim: #ece5d4;
+  --ink: #2a2620;
+  --indigo: #233b5e;
+  --gold: #b8924a;
+  --seal: #a3403f;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Respect iPhone notch / home-indicator safe areas when installed as a home-screen app */
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
